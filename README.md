@@ -343,10 +343,8 @@ We can reset it using the Grafana CLI without knowing the current password, prov
 ### Command
 
 ```bash
-kubectl exec -it -n monitoring \
-kind-prometheus-grafana-869c544b67-jwvb6 \
--c grafana -- \
-/usr/share/grafana/bin/grafana cli admin reset-admin-password 'prom-operator'
+kubectl exec -it -n monitoring kind-prometheus-grafana-7f64b759c5-rtdh2 -c grafana -- \
+grafana cli admin reset-admin-password 'NewPassword@123'
 ```
 
 **Explanation:**
